@@ -18,7 +18,7 @@ _Must be followed by a `box:` element (see next section)_
 
 `box|width|border:`
 
-_Must be indented two spaces deeper than it's parent. It's parent must be a `row:`
+_Must be indented two spaces deeper than it's parent. It's parent must be a `row:`_
 
 Options:
 
