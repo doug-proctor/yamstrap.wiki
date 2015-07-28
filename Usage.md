@@ -33,6 +33,14 @@ Options:
 
 - None
 
+###Spacing
+
+`spacing: <size>`
+
+Creates blank vertical spacing. Options:
+
+- size: <tiny, small, medium, large, huge>
+
 ##Typography
 
 ###Heading
@@ -67,16 +75,18 @@ Options:
 Options:
 
 - center: center-aligns the display text
+- destination: the page that the link will link to. Must match a page that exists for the current project. 
 
 ###Button
 
-`button|primary|secondary|right: display text`
+`button|primary|secondary|right: display text|destination`
 
 Options:
 
 - primary: applies the theme's styling for primary buttons
 - secondary: applies the theme's styling for secondary buttons 
 - right: positions the button against the right side of its container
+- destination: the page that the button will link to. Must match a page that exists for the current project. 
 
 ##Forms
 
@@ -120,8 +130,37 @@ Options:
 
 ###Submit button
 
-_See button_
+_See: button_
 
+
+
+##Misc
+
+###message
+
+`message|<type>|center: display text`
+
+Options:
+
+- type: <info, success, warning, danger>
+- center: center-aligns the display text
+
+###image
+
+`image: text label`
+
+Options:
+
+- text label (optional): Replaces the image icon with the specified text label
+
+###circle
+
+`circle|<size>: text label`
+
+Options:
+
+- size: <tiny, small, medium, large, huge> the size of the circle
+- text label (optional): The text to display inside the circle 
 
 
 
