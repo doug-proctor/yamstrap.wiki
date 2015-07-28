@@ -100,6 +100,14 @@ Options:
 
 #Forms
 
+###Form
+
+`form|inline:`
+
+Options:
+
+- inline: creates an inline form. Label text will be used for placeholders instead (labels will not be shown)
+
 ###Text field
 
 `textfield|error: label text|error message text`
