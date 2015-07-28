@@ -1,4 +1,4 @@
-##Structure
+#Structure
 
 ###Jumbotron
 
@@ -41,7 +41,7 @@ Creates blank vertical spacing. Options:
 
 - size: <tiny, small, medium, large, huge>
 
-##Typography
+#Typography
 
 ###Heading
 
