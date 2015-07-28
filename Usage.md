@@ -48,14 +48,11 @@ Example:
 ```
 - tabs:
   - tab: Tab 1
-    - box|100:
-      paragraph: This is the content for the first tab
+    - paragraph: This is the content for the first tab
   - tab: Tab 2
-    - box|100:
-      paragraph: This is the content for the second tab
+    - paragraph: This is the content for the second tab
   - tab: Tab 3
-    - box|100:
-      paragraph: This is the content for the third tab
+    - paragraph: This is the content for the third tab
 ```
 
 ###Line
