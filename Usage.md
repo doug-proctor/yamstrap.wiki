@@ -79,12 +79,11 @@ Options:
 
 ###Button
 
-`button|primary|secondary|right: display text|destination`
+`button|<style>|right: display text|destination`
 
 Options:
 
-- primary: applies the theme's styling for primary buttons
-- secondary: applies the theme's styling for secondary buttons 
+- style: <primary, success, info, warning, danger: applies the theme's styling 
 - right: positions the button against the right side of its container
 - destination: the page that the button will link to. Must match a page that exists for the current project. 
 
