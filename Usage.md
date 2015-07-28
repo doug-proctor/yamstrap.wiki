@@ -1,3 +1,14 @@
+#Navigation
+
+###Navbar
+
+`navbar|responsive: link 1|destination, link 2|destination, link 3|destination,...`
+
+Options:
+
+- responsive: navigation collapses at mobile breakpoint
+- destination: the page that the nav item will link to. Must match a page that exists for the current project. 
+
 #Structure
 
 ###Jumbotron
