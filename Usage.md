@@ -83,7 +83,7 @@ Options:
 
 Options:
 
-- style: <primary, success, info, warning, danger: applies the theme's styling 
+- style: <primary, success, info, warning, danger>: applies the theme's styling 
 - right: positions the button against the right side of its container
 - destination: the page that the button will link to. Must match a page that exists for the current project. 
 
