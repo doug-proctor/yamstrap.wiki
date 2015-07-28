@@ -72,12 +72,13 @@ Options:
 
 ###Paragraph
 
-`p|center|lead: display text`
+`p|center|lead|bold: display text`
 
 Options:
 
 - center: center-aligns the display text
 - lead: a larger font-size for lead-in paragraphs
+- bold: emboldens the text
 
 ###Link
 
@@ -186,10 +187,11 @@ Options:
 
 ###circle
 
-`circle|<size>: text label`
+`circle|<size>|<icon>: text label`
 
 Options:
 
 - size: <tiny, small, medium, large, huge> the size of the circle
+- icon: <facebook, twitter, youtube, googleplus, instagram>
 - text label (optional): The text to display inside the circle 
 
