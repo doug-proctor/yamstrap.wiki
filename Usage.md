@@ -36,6 +36,28 @@ Options:
 - width: <100, 75, 66, 50, 33, 25> Percentage width of the box.
 - border: applies a border to the box.
 
+###tabs
+
+Parent: `tabs:`
+Children: '-  tab:
+
+`tab:`s must contain an indented `box:` of content
+
+Example:
+
+```
+- tabs:
+  - tab: Tab 1
+    - box|100:
+      paragraph: This is the content for the first tab
+  - tab: Tab 2
+    - box|100:
+      paragraph: This is the content for the second tab
+  - tab: Tab 3
+    - box|100:
+      paragraph: This is the content for the third tab
+```
+
 ###Line
 
 `line: thin`
