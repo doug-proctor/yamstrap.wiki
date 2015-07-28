@@ -8,9 +8,30 @@ Options:
 
 - None.
 
+###Row
 
+`row:`
 
+_Must be followed by a `box:` element (see next section)_
 
+###Box
+
+`box|width|border:`
+
+_Must be indented two spaces deeper than it's parent. It's parent must be a `row:`
+
+Options:
+
+- width: <100, 75, 66, 50, 33, 25> Percentage width of the box.
+- border: applies a border to the box.
+
+###Line
+
+`line: thin`
+
+Options:
+
+- None
 
 ##Typography
 
@@ -46,6 +67,16 @@ Options:
 Options:
 
 - center: center-aligns the display text
+
+###Button
+
+`button|primary|secondary|right: display text`
+
+Options:
+
+- primary: applies the theme's styling for primary buttons
+- secondary: applies the theme's styling for secondary buttons 
+- right: positions the button against the right side of its container
 
 ##Forms
 
