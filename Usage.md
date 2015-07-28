@@ -108,6 +108,15 @@ Options:
 
 - inline: creates an inline form. Label text will be used for placeholders instead (labels will not be shown)
 
+Example:
+
+```
+- form|inline:
+  - textfield: Username
+  - passwordfield: Password
+  - submit: Log in
+```
+
 ###Text field
 
 `textfield|error: label text|error message text`
