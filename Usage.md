@@ -27,7 +27,7 @@ _Must be followed by a `box:` element (see next section)_
 
 ###Box
 
-`box|width|border:`
+`box|width|border|center:`
 
 _Must be indented two spaces deeper than it's parent. It's parent must be a `row:`_
 
@@ -35,6 +35,7 @@ Options:
 
 - width: <100, 75, 66, 50, 33, 25> Percentage width of the box.
 - border: applies a border to the box.
+- center: center-align everything in the box
 
 ###tabs
 
