@@ -88,7 +88,7 @@ Options:
 - right: positions the button against the right side of its container
 - destination: the page that the button will link to. Must match a page that exists for the current project. 
 
-##Forms
+#Forms
 
 ###Text field
 
@@ -132,9 +132,7 @@ Options:
 
 _See: button_
 
-
-
-##Misc
+#Misc
 
 ###message
 
@@ -161,9 +159,4 @@ Options:
 
 - size: <tiny, small, medium, large, huge> the size of the circle
 - text label (optional): The text to display inside the circle 
-
-
-
-
-
 
